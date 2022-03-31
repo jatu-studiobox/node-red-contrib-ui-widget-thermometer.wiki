@@ -21,10 +21,6 @@ npm install @studiobox/node-red-contrib-ui-widget-thermometer
 node-red
 ```
 
-5. Add UI Widget Thermometer
-
-
-
 ### Node Settings
 
 ![widget-settings](https://user-images.githubusercontent.com/43282496/159112367-83c602d5-632b-47f0-a1ab-3ce5591e8b89.png)
@@ -56,4 +52,5 @@ Using *msg* object.
 *If payload has value more than Max. Temperature settings, result thermometer mercury height at 100%.And if payload has value less than Mix. Temperature settings, result thermometer mercury height at 0%.*
 
 ## Examples
+
 After install, see usage examples at Node-RED Import menu. Examples at '@studiobox/node-red-contrib-ui-widget-thermometer'.
