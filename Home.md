@@ -67,4 +67,4 @@ After install, see usage examples at Node-RED Import menu. Examples at '@studiob
 
 ### Change Logs
 
-[See change logs detail](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/wiki/Change-Logs)
+[See change logs detail](./Change-Logs)
