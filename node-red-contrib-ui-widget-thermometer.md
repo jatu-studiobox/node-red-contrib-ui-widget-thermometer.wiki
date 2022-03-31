@@ -1,5 +1,3 @@
-# node-red-contrib-ui-widget-thermometer
-
 ![thermo-title](https://user-images.githubusercontent.com/43282496/161096690-83c352e5-8533-4431-8001-574507b07661.png)
 
 <a href="https://nodered.org/" target="_blank">Node-RED</a> UI Widget Thermometer node for <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard</a>. Easy to use for display temperature on Node-RED Dashboard.
