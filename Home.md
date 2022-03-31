@@ -66,3 +66,7 @@ Using *msg* object.
 ### Flow Examples
 
 After install, see usage examples at Node-RED Import menu. Examples at '@studiobox/node-red-contrib-ui-widget-thermometer'.
+
+### Change Logs
+
+[See change logs detail](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/wiki/Change-Logs)
