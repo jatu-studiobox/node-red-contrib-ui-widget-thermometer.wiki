@@ -50,12 +50,12 @@ node-red
 * No. 7 : Unit - Unit for display, includes °C and °F
 * No. 8 : Scale - Thermometer size for display, includes 'normal' and 'small'
 
-### Input API
-Using *msg* object.
+### API Input
+Using `msg` object.
 
-| Property     | Mandatory   | Type    | Description |
-| ------------ |:-----------:|:-------:| ----------- |
-| payload      | Yes         | Integer | Value for display on thermometer |
+| Property     | Mandatory   | Type      | Description |
+| ------------ |:-----------:|:---------:| ----------- |
+| payload      | Yes         | `Integer` | Temperature value for display on thermometer |
 
 *Remark*
 
