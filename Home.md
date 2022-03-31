@@ -4,7 +4,7 @@
 
 <a href="https://nodered.org/" target="_blank">Node-RED</a> UI Widget Thermometer node for <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard</a>. Suitable for temperature display.
 
-## Getting Started
+### Getting Started
 1. First, install <a href="https://nodered.org/docs/getting-started/local" target="_blank">Node-RED</a> by follow Node-RED installation guideline.
 
 2. Install <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard by follow Node-RED Dashboard installation guideline.</a>
@@ -20,6 +20,10 @@ npm install @studiobox/node-red-contrib-ui-widget-thermometer
 ```
 node-red
 ```
+
+5. Add UI Widget Thermometer
+
+
 
 ### Node Settings
 
