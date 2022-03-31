@@ -21,7 +21,16 @@ npm install @studiobox/node-red-contrib-ui-widget-thermometer
 node-red
 ```
 
-### Node Settings
+### Example
+
+
+
+
+### Usage
+
+### 
+
+#### Node Settings
 
 ![widget-settings](https://user-images.githubusercontent.com/43282496/159112367-83c602d5-632b-47f0-a1ab-3ce5591e8b89.png)
 
