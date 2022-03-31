@@ -2,7 +2,7 @@
 
 ![thermo-title](https://user-images.githubusercontent.com/43282496/161096690-83c352e5-8533-4431-8001-574507b07661.png)
 
-<a href="https://nodered.org/" target="_blank">Node-RED</a> UI Widget Thermometer node for <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard</a>. Suitable for temperature display.
+<a href="https://nodered.org/" target="_blank">Node-RED</a> UI Widget Thermometer node for <a href="https://flows.nodered.org/node/node-red-dashboard" target="_blank">Node-RED Dashboard</a>. Easy to use for display temperature on Node-RED Dashboard.
 
 ### Getting Started
 1. First, install <a href="https://nodered.org/docs/getting-started/local" target="_blank">Node-RED</a> by follow Node-RED installation guideline.
