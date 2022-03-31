@@ -41,14 +41,14 @@ node-red
 
 #### Description
 
-* No. 1 : Title - Thermometer's title
-* No. 2 : Top Area Color - Thermometer's mercury color at top area
-* No. 3 : Middle Area Color - Thermometer's mercury color at middle area
-* No. 4 : Bottom Area Color - Thermometer's mercury color at bottom area
-* No. 5 : Min. Temperature - Mininum temperature of thermometer for display
-* No. 6 : Max. Temperature - Maxinum temperature of thermometer for display
-* No. 7 : Unit - Unit for display, includes °C and °F
-* No. 8 : Scale - Thermometer size for display, includes 'normal' and 'small'
+* No. `1` : Title - Thermometer's title
+* No. `2` : Top Area Color - Thermometer's mercury color at top area
+* No. `3` : Middle Area Color - Thermometer's mercury color at middle area
+* No. `4` : Bottom Area Color - Thermometer's mercury color at bottom area
+* No. `5` : Min. Temperature - Mininum temperature of thermometer for display
+* No. `6` : Max. Temperature - Maxinum temperature of thermometer for display
+* No. `7` : Unit - Unit for display, includes °C and °F
+* No. `8` : Scale - Thermometer size for display, includes 'normal' and 'small'
 
 ### API Input
 Using `msg` object.
