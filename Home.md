@@ -63,7 +63,7 @@ Using `msg` object.
 
 ### Usage Examples
 
-After install, see usage examples at Node-RED Import menu. Examples at '@studiobox/node-red-contrib-ui-widget-thermometer'.
+After install, see usage examples at Node-RED Import menu. Examples at `@studiobox/node-red-contrib-ui-widget-thermometer`.
 
 ### Change Logs
 
