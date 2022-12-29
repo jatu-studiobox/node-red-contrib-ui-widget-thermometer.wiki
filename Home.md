@@ -35,6 +35,8 @@ node-red
 
 ![widget-settings](https://user-images.githubusercontent.com/43282496/159112367-83c602d5-632b-47f0-a1ab-3ce5591e8b89.png)
 
+![number-of-color](https://user-images.githubusercontent.com/43282496/209892502-e8c570b5-2eab-4f65-ac3e-17dd3f7caf0b.png)
+
 #### Widget Display
 
 ![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
@@ -49,6 +51,7 @@ node-red
 * No. `6` : Max. Temperature - Maxinum temperature of thermometer for display
 * No. `7` : Unit - Unit for display, includes °C and °F
 * No. `8` : Scale - Thermometer size for display, includes 'normal' and 'small'
+* No. `9` : Number of colors - Able to choose number of color(s) for display on mercury, 1-3 color(s)
 
 ### API Input
 Using `msg` object.
