@@ -37,6 +37,8 @@ node-red
 
 ![number-of-color](https://user-images.githubusercontent.com/43282496/209892502-e8c570b5-2eab-4f65-ac3e-17dd3f7caf0b.png)
 
+![number-of-decimals](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/b86e511f-bb77-4daa-8a48-d40348fe69a8)
+
 #### Widget Display
 
 ![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
