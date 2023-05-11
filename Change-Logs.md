@@ -1,3 +1,6 @@
+**Version 0.6.6**
+* Change 'Not show' to 'Hide' word at display level percentage setting.
+
 **Version 0.6.5**
 * Able to set display level percentage (Hide/Show).
 
