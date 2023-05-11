@@ -1,5 +1,5 @@
 **Version 0.6.5**
-* Able to set display level percentage (Show/Not show).
+* Able to set display level percentage (Hide/Show).
 
 **Version 0.6.1**
 * Update display setting temperature value with decimal(s).
