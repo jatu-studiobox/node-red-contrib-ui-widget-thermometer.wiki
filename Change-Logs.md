@@ -1,3 +1,6 @@
+**Version 0.6.5**
+* Able to set display level percentage.
+
 **Version 0.6.1**
 * Update display setting temperature value with decimal(s).
 * Update Example at random function, able to set payload with decimal(s).
