@@ -1,5 +1,5 @@
 **Version 0.6.0**
-* Able to use payload temperature decimals number (0-3 decimals).
+* Able to use temperature value with decimal(s) for display, 0-3 decimal(s).
 
 **Version 0.5.4**
 * Able to choose number of color(s) (1-3) for display on the mercury.
