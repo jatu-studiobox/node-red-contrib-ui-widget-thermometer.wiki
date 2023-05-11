@@ -1,3 +1,7 @@
+**Version 0.6.1**
+* Update display setting temperature value with decimal(s).
+* Update Example at random function, able to set payload with decimal(s).
+
 **Version 0.6.0**
 * Able to use temperature value with decimal(s) for display, 0-3 decimal(s).
 
