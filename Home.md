@@ -68,7 +68,7 @@ Using `msg` object.
 
 | Property     | Mandatory   | Type      | Description |
 | ------------ |:-----------:|:---------:| ----------- |
-| payload      | Yes         | `Decimals` | Temperature value for display on thermometer |
+| payload      | Yes         | `Number` | Temperature value for display on thermometer |
 
 *Remark*
 
