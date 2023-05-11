@@ -47,6 +47,8 @@ node-red
 
 ![display-decimal](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/be89db42-bd53-4053-b477-d2bc241bea84)
 
+![dsiplay hide-show percentage](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/226b38d2-7070-4b29-8aef-6f0765faf7ec)
+
 #### Description
 
 * No. `1` : Title - Thermometer's title
