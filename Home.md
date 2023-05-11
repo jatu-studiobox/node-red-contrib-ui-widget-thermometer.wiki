@@ -39,6 +39,8 @@ node-red
 
 ![decimal-of-temp](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/775e195c-aae7-4571-b34c-c6a69294a80b)
 
+![display percentage](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/e1772b78-fb4f-4bc2-a2d6-672e47565508)
+
 #### Widget Display
 
 ![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
@@ -57,6 +59,7 @@ node-red
 * No. `8` : Scale - Thermometer size for display, includes 'normal' and 'small'
 * No. `9` : Number of colors - Able to choose number of color(s) for display on mercury, 1-3 color(s)
 * No. `10` : Decimal(s) of Temp. - Able to use temperature value with decimal(s) for display, 0-3 decimal(s)
+* No. `11` : Display level %
 
 ### API Input
 Using `msg` object.
