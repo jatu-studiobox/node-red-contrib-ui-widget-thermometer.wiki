@@ -1,3 +1,7 @@
+**Version 0.6.7**
+* Update checking process min. temp. must least than or equal max. temp.
+* Update auto correct min. temp. and max. temp input value.
+
 **Version 0.6.6**
 * Change 'Not show' to 'Hide' word at display level percentage setting.
 
