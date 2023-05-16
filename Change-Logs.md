@@ -1,4 +1,7 @@
 **Version 0.7.0**
+* Fix some error.
+
+**Version 0.7.0**
 * Update switching tab recognize last value, while waiting new payload temperature.
 * Update hide error section at init state.
 
