@@ -1,3 +1,6 @@
+**Version 0.7.2**
+* Update node help files.
+
 **Version 0.7.1**
 * Fix some error.
 
