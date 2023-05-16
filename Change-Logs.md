@@ -1,3 +1,7 @@
+**Version 0.7.0**
+* Update switching tab recognize last value, while waiting new payload temperature.
+* Update hide error section at init state.
+
 **Version 0.6.7**
 * Update checking process min. temp. must least than or equal max. temp.
 * Update auto correct min. temp. and max. temp input value.
