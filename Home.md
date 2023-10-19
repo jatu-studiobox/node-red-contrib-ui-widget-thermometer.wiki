@@ -41,6 +41,8 @@ node-red
 
 ![set display percentage](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/77e75b57-28fc-4c03-82e6-9906182116e1)
 
+![set font size current temp](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/f7a96d55-8cb7-448a-9de7-5921580b4f0a)
+
 #### Widget Display
 
 ![widget-display](https://user-images.githubusercontent.com/43282496/159112338-5bddcab9-baf8-430f-90e5-9b3fe030bb83.png)
@@ -48,6 +50,8 @@ node-red
 ![display-decimal](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/be89db42-bd53-4053-b477-d2bc241bea84)
 
 ![dsiplay hide-show percentage](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/226b38d2-7070-4b29-8aef-6f0765faf7ec)
+
+![set font size current temp](https://github.com/jatu-studiobox/node-red-contrib-ui-widget-thermometer/assets/43282496/d690dd64-6332-49fa-90ae-87d2a026a0dc)
 
 #### Description
 
@@ -62,6 +66,7 @@ node-red
 * No. `9` : Number of colors - Able to choose number of color(s) for display on mercury, 1-3 color(s)
 * No. `10` : Decimal(s) of Temp. - Able to use temperature value with decimal(s) for display, 0-3 decimal(s)
 * No. `11` : Display level % - Able to set display level percentage (Hide/Show).
+* No. `12` : Current Temp. Size - Able to set current temperature font size for display (1.2 to 3.2 step 0.2).
 
 ### API Input
 Using `msg` object.
