@@ -1,3 +1,6 @@
+**Version 0.7.7**
+* Update issue #10 add set display current temperature font size.
+
 **Version 0.7.6**
 * Update readme files.
 
